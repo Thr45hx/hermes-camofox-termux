@@ -1,0 +1,9 @@
+#!/data/data/com.termux/files/usr/bin/sh
+# Start the termux-services (runit) supervisor at boot so enabled services under
+# $PREFIX/var/service come up without a login shell. Brings up camofox-server et al.
+PREFIX="/data/data/com.termux/files/usr"
+export PATH="$PREFIX/bin:$PATH"
+export SVDIR="$PREFIX/var/service"
+export LOGDIR="$PREFIX/var/log"
+# service-daemon runs runsvdir; harmless if already running.
+setsid sh -c 'service-daemon start' >/dev/null 2>&1 < /dev/null &
