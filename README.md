@@ -1,5 +1,16 @@
 # hermes-camofox-termux
 
+[![platform: Termux/Android](https://img.shields.io/badge/platform-Termux%2FAndroid-3DDC84?logo=android&logoColor=white)](https://termux.dev)
+[![no proot / no root](https://img.shields.io/badge/no%20proot-no%20root-success)](#)
+[![requires: camoufox-termux-native](https://img.shields.io/badge/requires-camoufox--termux--native-8A2BE2)](https://github.com/Thr45hx/camoufox-termux-native)
+[![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+> **Part of a two-repo set:**
+> [**camoufox-termux-native**](https://github.com/Thr45hx/camoufox-termux-native) (the browser engine — **prerequisite**) ·
+> **hermes-camofox-termux** (this repo — the Hermes agent integration)
+>
+> [![← engine: camoufox-termux-native](https://img.shields.io/badge/%E2%86%90%20engine-camoufox--termux--native-blue)](https://github.com/Thr45hx/camoufox-termux-native)
+
 Wire the **[Hermes](https://github.com/NousResearch/hermes)** agent's built-in **"Camofox"**
 browser provider to a **native Termux Camoufox** — giving a Hermes agent running natively on
 Android real, anti-detect browser automation with **no proot and no root**.
